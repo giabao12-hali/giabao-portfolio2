@@ -146,6 +146,42 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Thung Lũng Thở - Valley Simulator",
+      href: "https://giabao12-hali.github.io/thung-lung-simulator/",
+      dates: "December 2026 - Present",
+      active: true,
+      description:
+        "A 3D browser game that simulates a living ecosystem across four maps, where animals hunt, breed, evolve and react to weather and seasons. Players can watch the valley, use nature powers, or live as one of five species. Built the simulation in a Web Worker, rendered it with React Three Fiber and GLSL shaders, and developed a .NET API with PostgreSQL for cloud saves.",
+      technologies: [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "React Three Fiber",
+        "GLSL",
+        "Web Workers",
+        "Vite",
+        "Vitest",
+        "C#",
+        ".NET 10",
+        "PostgreSQL",
+        "Docker",
+      ],
+      links: [
+        {
+          type: "Play",
+          href: "https://giabao12-hali.github.io/thung-lung-simulator/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/giabao12-hali/thung-lung-simulator",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/game.png",
+      video: "",
+    },
+    {
       title: "Make Your Trip",
       href: "",
       dates: "March 2026 - September 2026",
@@ -168,7 +204,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
+      image: "/make_your_trip.png",
       video: "",
     },
     {
@@ -186,7 +222,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
+      image: "/globaltix.png",
       video: "",
     },
     {
